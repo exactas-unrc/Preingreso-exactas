@@ -1,4 +1,4 @@
-# **Trayecto de Trabajo en torno a técnicas matemáticas**
+# **Trayecto de Trabajo en torno a Técnicas Matemáticas**
 
 [FCEFQyN](https://www.exa.unrc.edu.ar/)
 
