@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <rect width="1600" height="900" fill="#eef4fb"/>
+  <g fill="#2c5f8a" opacity="0.2" font-family="Georgia, serif" font-size="70">
+    <text x="90" y="140">π</text><text x="280" y="260">a² + b² = c²</text>
+    <text x="1150" y="170">∑</text><text x="1300" y="320">√x</text>
+    <text x="120" y="520">f(x) = mx + b</text><text x="1100" y="580">∫ x dx</text>
+    <text x="220" y="780">Δ = b² − 4ac</text><text x="1250" y="800">∞</text>
+    <text x="760" y="110">{ x ∈ ℝ }</text><text x="720" y="830">sen²θ + cos²θ = 1</text>
+  </g>
+</svg>
