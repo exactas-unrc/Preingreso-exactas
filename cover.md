@@ -4,7 +4,7 @@
 
 [Universidad Nacional de Río Cuarto](https://www.unrc.edu.ar/)
 <br>
-![](img/escudounrc.jpg ':id=escudo-cover')
+![](img/principal_sin_fondo.png ':id=escudo-cover')
 
 [Comenzar](README.md)
 
