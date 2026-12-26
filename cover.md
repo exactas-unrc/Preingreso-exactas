@@ -2,7 +2,7 @@
 
 <br>
 
-![](img/principal_sin_fondo.png ':id=escudo-cover :size=150')
+[![Escudo](img/principal_sin_fondo.png ':size=150')](https://www.exa.unrc.edu.ar)
 
 [Comenzar](README.md)
 
