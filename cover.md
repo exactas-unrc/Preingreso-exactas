@@ -8,4 +8,4 @@
 
 [Comenzar](README.md)
 
-![cover-logo](img/cover.webp)
+![cover-logo](img/fondo-mate.svg)
