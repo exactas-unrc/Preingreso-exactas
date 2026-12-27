@@ -1,19 +1,20 @@
-**¿Cuál es el desarrollo de (x + 3)²?**
+**¿Cuál es el desarrollo de $(x+3)^2$?**
 
 <details>
-<summary>A) x² + 9</summary>
-❌ No. Te falta el doble producto: 2 · x · 3.
+<summary>A) $x^2+9$</summary>
+❌ No. Te falta el doble producto: $2 \cdot x \cdot 3$.
 </details>
 
 <details>
-<summary>B) x² + 6x + 9</summary>
+<summary>B) $x^2+6x+9$</summary>
 ✅ ¡Correcto! Es el cuadrado de un binomio.
 </details>
 
 <details>
-<summary>C) x² + 3x + 9</summary>
-❌ Casi. El término del medio es el doble de x · 3.
+<summary>C) $x^2+3x+9$</summary>
+❌ Casi. El término del medio es el doble de $x \cdot 3$.
 </details>
+
 
 
 #  Estructura Repetitiva en la Resolución de Problemas Algorítmicos
