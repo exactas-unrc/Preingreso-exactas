@@ -2,4 +2,4 @@
 * [Introducción](introduction.md)
 * [¿Qué vamos a aprender?](seccion1.md)
 * [Manos a la obra](seccion2.md)
-* [Para seguir Aprendiendo](seccion3.md)
+* [Para seguir aprendiendo](seccion3.md)
