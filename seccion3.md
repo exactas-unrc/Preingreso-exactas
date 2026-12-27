@@ -1,5 +1,22 @@
-#  Estructura Repetitiva en la Resolución de Problemas Algorítmicos
+**¿Cuál es el desarrollo de (x + 3)²?**
 
+<details>
+<summary>A) x² + 9</summary>
+❌ No. Te falta el doble producto: 2 · x · 3.
+</details>
+
+<details>
+<summary>B) x² + 6x + 9</summary>
+✅ ¡Correcto! Es el cuadrado de un binomio.
+</details>
+
+<details>
+<summary>C) x² + 3x + 9</summary>
+❌ Casi. El término del medio es el doble de x · 3.
+</details>
+
+
+#  Estructura Repetitiva en la Resolución de Problemas Algorítmicos
 
 Retomaremos un ejercicio  visto en clases anteriores: Dada una grilla de *n x n* y las siguientes funciones: 
 
