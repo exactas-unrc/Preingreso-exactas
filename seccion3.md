@@ -1,5 +1,5 @@
 
-### Ahora te toca a vos
+## Ahora te toca a vos
 **¿Cuál es el desarrollo de $(x+3)^2$?**
 
 <details>
