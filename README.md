@@ -1,6 +1,6 @@
-# Computación
+# Trayecto de trabajo en Torno a Técnicas Matemáticas
 
-##  Actividades de Ingreso <!-- {docsify-ignore} -->
+##  Actividades de Preingreso <!-- {docsify-ignore} -->
 
 Este material está dirigido a los/las estudiantes que realicen Preingreso en la Facultad de Ciencias Exactas Físico-Químicas y Naturales  de la [UNRC].
 
