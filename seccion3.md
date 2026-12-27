@@ -1,5 +1,14 @@
+# Recordamos y aprendemos
 
-## Ahora te toca a vos
+Explicaciones teóricas breves, definiciones, propiedades, fórmulas.
+Incorporación de los videos explicativos.
+
+# Sistematización de lo estudiado
+
+Esquemas o síntesis de lo teórico.
+Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
+
+# Ahora te toca a vos
 **¿Cuál es el desarrollo de $(x+3)^2$?**
 
 <details>
