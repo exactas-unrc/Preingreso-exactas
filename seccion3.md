@@ -70,7 +70,7 @@ Paso 3: $x=\frac{7}{2}$
 
 **1. Explorá el gráfico**
 
-Escribí `f(x)=ax^2+bx+c` y mové los deslizadores. ¿Qué pasa cuando $a$ es negativo?
+Escribí $f(x)=ax^2+bx+c$ y mové los deslizadores. ¿Qué pasa cuando $a$ es negativo?
 
 <iframe src="https://www.geogebra.org/graphing" width="100%" height="500"></iframe>
 
