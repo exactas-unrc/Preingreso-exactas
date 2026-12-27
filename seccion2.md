@@ -1,229 +1,107 @@
-# Estructura Condicional en la resolución de problemas Algorítmicos
+# Recordamos y aprendemos
 
-Pulsa el botón ![ejecutar](img/runbtn.svg) en la ventana del editor, luego piensa un número entre el 1 y el 6 y  arroja un dado, ganas si  adivinaste el número que saldrá al tirar el dado, pierdes en caso contrario. 
+Explicaciones teóricas breves, definiciones, propiedades, fórmulas.
+Incorporación de los videos explicativos.
 
+# Sistematización de lo estudiado
 
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/Jssw9sFDA" width="800" height="600"></iframe>
+Esquemas o síntesis de lo teórico.
+Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
 
+# Ahora te toca a vos
+**¿Cuál es el desarrollo de $(x+3)^2$?**
 
+<details>
+<summary>A) $x^2+9$</summary>
+❌ No. Te falta el doble producto: $2 \cdot x \cdot 3$.
+</details>
 
-***Actividad***: Escribe un programa que luego de que elijas un número y tires el dado, dibuje un círculo en color verde si has tenido suerte y adivinaste el valor del dado. Si no has tenido suerte,  dibuja un círculo en algún otro color a elección.
+<details>
+<summary>B) $x^2+6x+9$</summary>
+✅ ¡Correcto! Es el cuadrado de un binomio.
+</details>
 
+<details>
+<summary>C) $x^2+3x+9$</summary>
+❌ Casi. El término del medio es el doble de $x \cdot 3$.
+</details>
 
+**Verdadero o falso**
 
-## Revisaremos algunos conceptos importantes antes de escribir un programa que resuelva este problema:
+$(a+b)^2 = a^2+b^2$
 
+<details><summary>Verdadero</summary>❌ No. Falta el término $2ab$.</details>
+<details><summary>Falso</summary>✅ ¡Correcto! $(a+b)^2 = a^2+2ab+b^2$.</details>
 
-[Si recordamos  al ejemplo de la primera clase multiplicar dos números(#nuestro-programa-que-multiplica-dos-números-en-javaScript), hemos utilizado variables para recordar valores, pero...]: # 
-Para dar solución a este problema vamos a necesitar recordar valores, las variables pueden ayudarnos pero...
+**Más de una correcta**
 
-## ¿Qué son las variables? 
- 
-Una variable es la combinación de las siguientes cosas: 
+¿Cuáles son iguales a $x^2-9$? Probá todas.
 
-* Un nombre  (o identificador) a elección, 
-* Una dirección en la memoria de la computadora, 
-* Un valor almacenado en esa dirección de la memoria que puede cambiar durante la ejecución del programa,
-* Un tipo, que especifica cuanto espacio ocupa ese valor en la memoria, y cómo interpretar este valor. 
+<details><summary>A) $(x-3)(x+3)$</summary>✅ Sí, es una diferencia de cuadrados.</details>
+<details><summary>B) $(x-3)^2$</summary>❌ No, da $x^2-6x+9$.</details>
+<details><summary>C) $(x+3)(x-3)$</summary>✅ Sí, el orden de los factores no cambia el producto.</details>
 
-> [!WARNING|label: Importante]
->  Para usar una variable necesitas, en primer lugar, declarar la variable! 
+**Pensá y compará**
 
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+Factorizá $x^2+5x+6$ en tu carpeta.
 
+<details><summary>💡 Pista</summary>Buscá dos números que sumen $5$ y multiplicados den $6$.</details>
+<details><summary>Ver la solución</summary>$(x+2)(x+3)$</details>
 
-## ¿Cómo cambiamos el valor almacenado en una variable?
+**Encontrá el error**
 
-***Asignación***: Una asignación cambia el valor de una variable. Una asignación es una sentencia de la forma:
-   
-   ```js
-    nombre_variable = expresion
-   ```
+Paso 1: $2(x+3)=10$  
+Paso 2: $2x+3=10$  
+Paso 3: $x=\frac{7}{2}$
 
-Donde  ``nombre_variable`` es el nombre elegido para la variable. La asignación cambia el valor de la variable  ``nombre_variable`` por el valor de  ``expresion``
+¿En qué paso está el primer error?
 
+<details><summary>En el paso 2</summary>✅ Sí. El $2$ también multiplica al $3$: $2x+6=10$.</details>
+<details><summary>En el paso 3</summary>❌ Ese paso sale bien del anterior. El error está antes.</details>
 
-Ejemplo: 
+**Elegí todas las soluciones**
 
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/l56tAFfey" width="800" height="600"></iframe>
+¿Qué valores verifican $x^2-4=0$?
 
-> [!TIP|label: NOTA]
-> Link para abrir este ejemplo en otra ventana del navegador [variables](https://editor.p5js.org/compuUNRCIngreso/sketches/l56tAFfey)
+<details><summary>$x=2$</summary>✅ Sí, $2^2-4=0$.</details>
+<details><summary>$x=-2$</summary>✅ Sí, $(-2)^2-4=0$.</details>
+<details><summary>$x=4$</summary>❌ No, $4^2-4=12$.</details>
 
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
 
-## Sentencia Condicional ``if``
+**1. Explorá el gráfico**
 
-```js 
-    ...
-    if (CONDICION) {
-        BLOQUE DE SENTENCIAS 
-    }
+Escribí $f(x)=ax^2+bx+c$ y mové los deslizadores. ¿Qué pasa cuando $a$ es negativo?
 
-    BLOQUE DE SENTENCIAS SIGUIENTES
-    ...
-```
+<iframe src="https://www.geogebra.org/graphing" width="100%" height="500"></iframe>
 
-![sentencia if .center](img/if.png ':size=50%')
+<details><summary>Ver qué deberías observar</summary>La parábola abre hacia abajo.</details>
 
+**2. Encontrá el error**
 
+$5-(x-3) = 5-x-3 = 2-x$
 
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+<details><summary>Ver el error</summary>El signo menos afecta a los dos términos: $5-x+3 = 8-x$.</details>
 
- 
-## Sentencia Condicional ``if-else`` 
+**3. Desafío con pistas**
 
+Factorizá $x^2-7x+12$
 
-```js
-    ...
-    if (CONDICION) {
-        BLOQUE DE SENTENCIAS 1 
-    } else{
-        BLOQUE DE SENTENCIAS 2 
-    }
+<details><summary>Pista 1</summary>Buscá dos números que multiplicados den $12$.</details>
+<details><summary>Pista 2</summary>Además tienen que sumar $-7$.</details>
+<details><summary>Solución</summary>$(x-3)(x-4)$</details>
 
-    BLOQUE DE SENTENCIAS SIGUIENTES
-    ...
+**4. Juego: subí de nivel** (anotá 1 punto por cada acierto al primer intento)
 
-```
-![sentencia if .center](img/if-else.png ':size=70%')
+Nivel 1: resolvé $2x+3=11$
 
+<details><summary>x = 7</summary>❌ Restá 3 antes de dividir.</details>
+<details><summary>x = 4</summary>✅ ¡Pasaste al nivel 2! Resolvé $x^2=25$
+<details><summary>Solo x = 5</summary>❌ Falta una solución.</details>
+<details><summary>x = 5 y x = -5</summary>🏆 ¡Ganaste!</details>
+</details>
 
+**5. ¿Cómo venís?**
 
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
-
-##   Operadores de comparación
- 
-Los operadores de comparación nos permiten comparar el valor de dos expresiones:
-
-```js
-    EXPR > EXPR
-    EXPR >= EXPR
-    EXPR < EXPR
-    EXPR <= EXPR
-    EXPR == EXPR
-    EXPR != EXPR
-```
-
-Estas expresiones booleanas, o condiciones, pueden ser usadas en el contexto de las sentencias condicionales.
-
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *  
-
-##  Ahora si volvamos a tirar el dado...
-
-> [!TIP|label:Ayuda]
-> Algunas funciones de utilidad:
->   - [fill()](https://p5js.org/es/reference/p5/fill/) : Establece el color que se va a utilizar para rellenar las formas.
->   - [circle()](https://p5js.org/es/reference/p5/circle/): Dibuja un círculo.
->
-> Haciendo click sobre el nombre de las mismas puedes investigar, en su documentación, como se utilizan.
- 
-
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/Jssw9sFDA" width="800" height="600"></iframe>
-
-> [!TIP|label:NOTA]
-> Link para abrir este ejercicio en otra ventana del navegador [tirar los dados](https://editor.p5js.org/compuUNRCIngreso/sketches/Jssw9sFDA) 
-
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
-
-
-## Actividad 2: Dónde esta el punto (1)?
- 
-Al pulsar el botón ![ejecutar](img/runbtn.svg) en la ventana del editor se mostrará el Lienzo, de tamaño **500 x 500**, dividido en dos partes iguales  por una línea recta horizontal.  Se  proveen variables ``mouseX`` y  ``mouseY`` que almacenan las coordenadas ``(x, y)`` del punto  donde se hace ***click*** sobre el lienzo. 
-
-La tarea consiste en escribir un programa que decida si se hizo  ***click*** por encima o por debajo de la línea horizontal.
-
-> [!TIP|label:Ayuda]
-> Notar que cada vez que se hace ***click*** sobre el lienzo, en la esquina inferior derecha se muestran las coordenadas del ***click***! Esto puede ayudarte al inicio para ubicarte en el sistema de coordenadas cartesianas.  
-
-
-> [!WARNING|label:Pregunta]
-> Nuestro lienzo esta representado como un ***sistema de coordenadas cartesianas***! ¿Dónde esta representado el punto `(0,0)` en este sistema de coordenadas?
- 
-
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/3eExV-33b" width="800" height="600"></iframe>
-
-> [!TIP|label:NOTA]
-> Link para abrir este ejercicio en otra ventana del navegador [Donde esta el punto (1)?](https://editor.p5js.org/compuUNRCIngreso/sketches/3eExV-33b)
-
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
-
-
-## Actividad 3: Dónde esta el punto (2)?
- 
-
-En este caso, al pulsar el botón ![ejecutar](img/runbtn.svg) en la ventana del editor, encontrarás el Lienzo divido en cuatro cuadrantes. Nuevamente se proveen las variables que almacenan las coordenadas ``(x, y)`` del punto donde se hizo ***click*** (``mouseX`` y  ``mouseY``). 
-
-Escribir un programa que decida  en qué cuadrante se ha hecho ***click*** (*arriba-derecha*, *arriba-izquierda*, *abajo-derecha* o *abajo-izquierda*). 
-
-
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/OnSK_3K-7" width="800" height="600"></iframe>
-
-
-> [!TIP|label:NOTA]
-> Link para abrir este ejercicio en otra ventana del navegador [Donde esta el punto (2)?](https://editor.p5js.org/compuUNRCIngreso/sketches/OnSK_3K-7)
-   
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
-
-##  Actividad 4: Le dí a la figura?
-
-Cuando ejecutas este programa (botón  ![ejecutar](img/runbtn.svg)), se dibuja un círculo de tamaño aleatorio en el lienzo. Las partes (*centro* y *diametro*) de este círculo quedarán almacenadas en las variables: ``xCentro``, ``yCentro`` y ``diametro``. Además, contamos con las variables ``mouseX`` y ``mouseY``,  utilizadas anteriormente,  que almacenan las coordenadas de un ***click***. Esta actividad consiste en escribir un programa que  decida si se hizo ***click*** dentro del círculo o fuera de él.
-
-
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/N4XRJQjAK" width="800" height="600"></iframe>
-
-> [!TIP|label:NOTA]
-> Link para abrir este ejercicio en otra ventana del navegador [Le dí a la figura?](https://editor.p5js.org/compuUNRCIngreso/sketches/N4XRJQjAK) 
-
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
-
-
-##  Actividad 5: Le dí a la figura (2)?
- 
-Cuando ejecutas este programa (botón  ![ejecutar](img/runbtn.svg)), se dibuja un cuadrado de tamaño aleatorio en el lienzo. El tamaño de los lados de este cuadrado   quedará almacenada en la variable: ``sideSise``; y las coordenadas `(x,y)` de la esquina superior izquierda del cuadrado quedará almacenada en las variables `xCoord` e `yCoord`, respectivamente. Además, contamos con las variables ``mouseX`` y ``mouseY``,  que almacenan las coordenadas de un *click*. Esta actividad consiste en escribir un programa que  decida si se hizo *click* dentro del cuadrado o fuera de él.
-
-
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/obPixCPm6"  width="800" height="600">></iframe>
-
-
-> [!TIP|label:NOTA]
-> Link para abrir este ejercicio en otra ventana del navegador [Le dí a la figura?](https://editor.p5js.org/compuUNRCIngreso/sketches/obPixCPm6)
-
-
-##  Actividad 6: Que no se escape Angry Bird!
-
-
-
-Cuando ejecutas este programa (botón  ![ejecutar](img/runbtn.svg)), tendrás a ***Angry Bird*** en su posición inicial, has ***click*** en el lienzo para comenzar.
-
-Cada vez que presionas la tecla `->`, ***Angry Bird*** se mueve unos pasos hacia adelante!
- 
-
-> [!WARNING|label:Atención]
-> Nos detenemos y analizamos el código provisto con detalle. 
-
-
-
-***Angry Bird*** desaparece cuando sobrepasa los límites del lienzo! La tarea consiste en modificar el código provisto para que ***Angry Bird*** vuelva a comenzar desde su posición inicial cuando éste sobrepasa los límites del lienzo. 
-
-
-Algunas variables necesarias para resolver este problema:
-
-* `windowWidth`: almacena el  ancho del lienzo
-* `windowHeight`: almacena la altura del lienzo
-
-* `birdX`: almacena la  coordenada x de la  posición de angry bird en el lienzo
-* `birdY`: almacena la  coordenada y de la  posición de angry bird en el lienzo
-
-
-<iframe src="https://editor.p5js.org/compuUNRCIngreso/sketches/K22t_WWgl" . width="800" height="600">></iframe>
-
-
-> [!TIP|label:NOTA]
-> Link para abrir este ejercicio en otra ventana del navegador [Angry Bird en movimiento](https://editor.p5js.org/compuUNRCIngreso/sketches/K22t_WWgl)
- 
-### Ejercicio extra (para resolver en casa)
-
-Si te animás podes definir la la función **moveBackward()**,  que mueve a ***AngryBird*** 20 pasos hacia atrás cuando se presiona la tecla `<-`  
-
- 
+<details><summary>🟢 Lo entendí</summary>Seguí con la próxima sección.</details>
+<details><summary>🟡 Tengo dudas</summary>Rehacé el desafío sin mirar las pistas.</details>
+<details><summary>🔴 Necesito repasar</summary>Volvé a la explicación y probá de nuevo.</details> 
