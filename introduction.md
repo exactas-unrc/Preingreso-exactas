@@ -1,6 +1,8 @@
-# ¿Qué estudia esta disciplina?
+# ¿Qué nos vamos a encontrar en esta página?
 
-* Análisis y desarrollo de ***algoritmos***
+Presentación breve de lo que se va a encontrar en la página, cómo es su organización y explicitación de los objetivos pretendidos
+
+<!-- * Análisis y desarrollo de ***algoritmos***
 
 * Representación de problemas e información (estructuras de datos)
 
@@ -300,3 +302,4 @@ enteros, aproximaciones de reales, vectores, matrices, imágenes, sonido, etc.
 También veremos que podremos hacer animaciones mostrando una sucesión de
 imágenes en la pantalla a una cierta velocidad. Nuestro cerebro interpreta esa
 secuencia de imágenes mostradas rápidamente como objetos en movimiento.
+-->
