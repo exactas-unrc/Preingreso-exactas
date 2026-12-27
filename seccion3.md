@@ -66,3 +66,42 @@ Paso 3: $x=\frac{7}{2}$
 <details><summary>$x=2$</summary>✅ Sí, $2^2-4=0$.</details>
 <details><summary>$x=-2$</summary>✅ Sí, $(-2)^2-4=0$.</details>
 <details><summary>$x=4$</summary>❌ No, $4^2-4=12$.</details>
+
+
+**1. Explorá el gráfico**
+
+Escribí `f(x)=ax^2+bx+c` y mové los deslizadores. ¿Qué pasa cuando $a$ es negativo?
+
+<iframe src="https://www.geogebra.org/graphing" width="100%" height="500"></iframe>
+
+<details><summary>Ver qué deberías observar</summary>La parábola abre hacia abajo.</details>
+
+**2. Encontrá el error**
+
+$5-(x-3) = 5-x-3 = 2-x$
+
+<details><summary>Ver el error</summary>El signo menos afecta a los dos términos: $5-x+3 = 8-x$.</details>
+
+**3. Desafío con pistas**
+
+Factorizá $x^2-7x+12$
+
+<details><summary>Pista 1</summary>Buscá dos números que multiplicados den $12$.</details>
+<details><summary>Pista 2</summary>Además tienen que sumar $-7$.</details>
+<details><summary>Solución</summary>$(x-3)(x-4)$</details>
+
+**4. Juego: subí de nivel** (anotá 1 punto por cada acierto al primer intento)
+
+Nivel 1: resolvé $2x+3=11$
+
+<details><summary>x = 7</summary>❌ Restá 3 antes de dividir.</details>
+<details><summary>x = 4</summary>✅ ¡Pasaste al nivel 2! Resolvé $x^2=25$
+<details><summary>Solo x = 5</summary>❌ Falta una solución.</details>
+<details><summary>x = 5 y x = -5</summary>🏆 ¡Ganaste!</details>
+</details>
+
+**5. ¿Cómo venís?**
+
+<details><summary>🟢 Lo entendí</summary>Seguí con la próxima sección.</details>
+<details><summary>🟡 Tengo dudas</summary>Rehacé el desafío sin mirar las pistas.</details>
+<details><summary>🔴 Necesito repasar</summary>Volvé a la explicación y probá de nuevo.</details>
