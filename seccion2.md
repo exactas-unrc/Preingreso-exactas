@@ -104,4 +104,19 @@ Nivel 1: resolvé $2x+3=11$
 
 <details><summary>🟢 Lo entendí</summary>Seguí con la próxima sección.</details>
 <details><summary>🟡 Tengo dudas</summary>Rehacé el desafío sin mirar las pistas.</details>
-<details><summary>🔴 Necesito repasar</summary>Volvé a la explicación y probá de nuevo.</details> 
+<details><summary>🔴 Necesito repasar</summary>Volvé a la explicación y probá de nuevo.</details>
+
+
+**1. Resolvé $2x = 8$**
+
+- [ ] $x=2$
+- [x] $x=4$
+- [ ] $x=6$
+
+**2. ¿Cuáles verifican $x^2-4=0$?**
+
+- [x] $x=2$
+- [x] $x=-2$
+- [ ] $x=4$
+
+
