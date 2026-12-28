@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parábola</title>
+<style>
+  body { font-family: sans-serif; text-align: center; margin: 0; color: #333; background: #fff; }
+  svg { width: 100%; max-width: 400px; }
+  label { display: block; margin: 6px; }
+  input { width: 200px; vertical-align: middle; accent-color: #a21d1a; }
+  #formula { font-size: 1.3rem; color: #a21d1a; font-weight: bold; }
+</style>
+<p id="formula"></p>
+<svg viewBox="-10 -10 20 20">
+  <path d="M-10 0H10M0-10V10" stroke="#555" stroke-width=".08"/>
+  <path id="grilla" stroke="#ddd" stroke-width=".04"/>
+  <path id="curva" fill="none" stroke="#a21d1a" stroke-width=".18"/>
+</svg>
+<label>a <input type="range" id="a" min="-3" max="3" step="0.5" value="1"></label>
+<label>b <input type="range" id="b" min="-6" max="6" step="1" value="0"></label>
+<label>c <input type="range" id="c" min="-8" max="8" step="1" value="0"></label>
+<script>
+  var lineas = '';
+  for (var i = -10; i <= 10; i++) if (i) lineas += 'M' + i + '-10V10M-10 ' + i + 'H10';
+  document.getElementById('grilla').setAttribute('d', lineas);
+
+  function dibujar() {
+    var a = +document.getElementById('a').value;
+    var b = +document.getElementById('b').value;
+    var c = +document.getElementById('c').value;
+    var puntos = [];
+    for (var x = -10; x <= 10; x += 0.1) {
+      var y = a * x * x + b * x + c;
+      puntos.push(x.toFixed(2) + ' ' + (-y).toFixed(2)); // en SVG el eje y va hacia abajo
+    }
+    document.getElementById('curva').setAttribute('d', 'M' + puntos.join('L'));
+    document.getElementById('formula').textContent =
+      'y = (' + a + ')x² + (' + b + ')x + (' + c + ')';
+  }
+
+  document.querySelectorAll('input').forEach(function (d) { d.oninput = dibujar; });
+  dibujar();
+</script>
+</html>
