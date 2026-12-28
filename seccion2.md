@@ -70,11 +70,11 @@ Paso 3: $x=\frac{7}{2}$
 
 **1. Explorá el gráfico**
 
-Escribí $f(x)=ax^2+bx+c$ y mové los deslizadores. ¿Qué pasa cuando $a$ es negativo?
+Mové los deslizadores. ¿Qué pasa cuando $a$ es negativo? ¿Qué cambia al mover $c$?
 
-<iframe src="https://www.geogebra.org/graphing" width="100%" height="500"></iframe>
+<iframe src="parabola.html" width="100%" height="600" style="border:0"></iframe>
 
-<details><summary>Ver qué deberías observar</summary>La parábola abre hacia abajo.</details>
+<details><summary>Ver qué deberías observar</summary>Si $a$ es negativo, la parábola abre hacia abajo. Al mover $c$, sube o baja, y cambia el punto donde corta al eje $y$.</details>
 
 **2. Encontrá el error**
 
