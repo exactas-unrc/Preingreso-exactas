@@ -116,115 +116,102 @@ $$P(10)=2\cdot 10^2+1=201$$
 
 
 ### Ahora te toca a vos
-**¿Cuál es el desarrollo de $(x+3)^2$?**
 
-<details>
-<summary>A) $x^2+9$</summary>
-❌ No. Te falta el doble producto: $2 \cdot x \cdot 3$.
-</details>
+> [!WARNING|label:Actividad 1 - Reconocemos polinomios]
+> Marcá todas las expresiones que son polinomios en $x$.
 
-<details>
-<summary>B) $x^2+6x+9$</summary>
-✅ ¡Correcto! Es el cuadrado de un binomio.
-</details>
+- [x] $3x^4-2x^2+5x-1$
+- [ ] $\dfrac{2}{x}+3x-1$
+- [x] $5x^3-2x+7$
+- [ ] $\sqrt{x}+2$
+- [x] $4x^2-3x+8$
+- [x] $7$
 
-<details>
-<summary>C) $x^2+3x+9$</summary>
-❌ Casi. El término del medio es el doble de $x \cdot 3$.
-</details>
+> [!WARNING|label:Actividad 2 - Clasificamos]
+> Completá los casilleros para $P(x)=-3x^4+2x^2-7x+5$.
 
-**Verdadero o falso**
+- Grado: [[4]]
+- Cantidad de términos: [[4]]
+- Coeficiente principal: [[-3]]
+- Término independiente: [[5]]
 
-$(a+b)^2 = a^2+b^2$
+> [!WARNING|label:Actividad 3 - Reducidos y completos]
+> Para cada polinomio, marcá si es reducido y si es completo. Si no está reducido, reducilo antes de decidir si es completo.
 
-<details><summary>Verdadero</summary>❌ No. Falta el término $2ab$.</details>
-<details><summary>Falso</summary>✅ ¡Correcto! $(a+b)^2 = a^2+2ab+b^2$.</details>
+**$P(x)=3x^3-2x^2+x-5$** ¿Es reducido?
 
-**Más de una correcta**
+- [x] Sí
+- [ ] No
 
-¿Cuáles son iguales a $x^2-9$? Probá todas.
+¿Es completo?
 
-<details><summary>A) $(x-3)(x+3)$</summary>✅ Sí, es una diferencia de cuadrados.</details>
-<details><summary>B) $(x-3)^2$</summary>❌ No, da $x^2-6x+9$.</details>
-<details><summary>C) $(x+3)(x-3)$</summary>✅ Sí, el orden de los factores no cambia el producto.</details>
+- [x] Sí
+- [ ] No
 
-**Pensá y compará**
+**$Q(x)=2x^3+4x^2-3x^3+1$** ¿Es reducido?
 
-Factorizá $x^2+5x+6$ en tu carpeta.
+- [ ] Sí
+- [x] No
 
-<details><summary>💡 Pista</summary>Buscá dos números que sumen $5$ y multiplicados den $6$.</details>
-<details><summary>Ver la solución</summary>$(x+2)(x+3)$</details>
+¿Es completo?
 
-**Encontrá el error**
+- [ ] Sí
+- [x] No
 
-Paso 1: $2(x+3)=10$  
-Paso 2: $2x+3=10$  
-Paso 3: $x=\frac{7}{2}$
+**$R(x)=5x^4-2x^2+7$** ¿Es reducido?
 
-¿En qué paso está el primer error?
+- [x] Sí
+- [ ] No
 
-<details><summary>En el paso 2</summary>✅ Sí. El $2$ también multiplica al $3$: $2x+6=10$.</details>
-<details><summary>En el paso 3</summary>❌ Ese paso sale bien del anterior. El error está antes.</details>
+¿Es completo?
 
-**Elegí todas las soluciones**
+- [ ] Sí
+- [x] No
 
-¿Qué valores verifican $x^2-4=0$?
+> [!WARNING|label:Actividad 4 - Calculamos valores]
+> Sea $P(x)=2x^2-3x+1$. Calculá y escribí cada resultado.
 
-<details><summary>$x=2$</summary>✅ Sí, $2^2-4=0$.</details>
-<details><summary>$x=-2$</summary>✅ Sí, $(-2)^2-4=0$.</details>
-<details><summary>$x=4$</summary>❌ No, $4^2-4=12$.</details>
+- $P(-2)=$ [[15]]
+- $P(0)=$ [[1]]
+- $P(3)=$ [[10]]
 
+> [!WARNING|label:Actividad 5 - Es raíz]
+> Sea $P(x)=x^2-x-6$. Marcá los valores que son raíces.
 
-**1. Explorá el gráfico**
-
-Mové los deslizadores. ¿Qué pasa cuando $a$ es negativo? ¿Qué cambia al mover $c$?
-
-<iframe src="parabola.html" width="100%" height="600" style="border:0"></iframe>
-
-<details><summary>Ver qué deberías observar</summary>Si $a$ es negativo, la parábola abre hacia abajo. Al mover $c$, sube o baja, y cambia el punto donde corta al eje $y$.</details>
-
-**2. Encontrá el error**
-
-$5-(x-3) = 5-x-3 = 2-x$
-
-<details><summary>Ver el error</summary>El signo menos afecta a los dos términos: $5-x+3 = 8-x$.</details>
-
-**3. Desafío con pistas**
-
-Factorizá $x^2-7x+12$
-
-<details><summary>Pista 1</summary>Buscá dos números que multiplicados den $12$.</details>
-<details><summary>Pista 2</summary>Además tienen que sumar $-7$.</details>
-<details><summary>Solución</summary>$(x-3)(x-4)$</details>
-
-**4. Juego: subí de nivel** (anotá 1 punto por cada acierto al primer intento)
-
-Nivel 1: resolvé $2x+3=11$
-
-<details><summary>x = 7</summary>❌ Restá 3 antes de dividir.</details>
-<details><summary>x = 4</summary>✅ ¡Pasaste al nivel 2! Resolvé $x^2=25$
-<details><summary>Solo x = 5</summary>❌ Falta una solución.</details>
-<details><summary>x = 5 y x = -5</summary>🏆 ¡Ganaste!</details>
-</details>
-
-**5. ¿Cómo venís?**
-
-<details><summary>🟢 Lo entendí</summary>Seguí con la próxima sección.</details>
-<details><summary>🟡 Tengo dudas</summary>Rehacé el desafío sin mirar las pistas.</details>
-<details><summary>🔴 Necesito repasar</summary>Volvé a la explicación y probá de nuevo.</details>
-
-
-**1. Resolvé $2x = 8$**
-
+- [ ] $x=0$
 - [ ] $x=2$
-- [x] $x=4$
-- [ ] $x=6$
-
-**2. ¿Cuáles verifican $x^2-4=0$?**
-
-- [x] $x=2$
+- [x] $x=3$
 - [x] $x=-2$
-- [ ] $x=4$
+
+> [!WARNING|label:Actividad 6 - Exploramos un polinomio]
+> Sea $P(x)=2x^3-3x^2-2x+3$.
+
+**A.** Marcá todo lo que es verdadero.
+
+- [x] Tiene grado $3$
+- [x] Tiene cuatro términos
+- [x] Su coeficiente principal es $2$
+- [ ] Su término independiente es $-2$
+- [x] Está reducido
+- [x] Es completo
+
+**B.** Calculá y escribí cada resultado.
+
+- $P(1)=$ [[0]]
+- $P(-1)=$ [[0]]
+- $P(2)=$ [[3]]
+
+**C.** Marcá cuáles son raíces.
+
+- [x] $x=1$
+- [x] $x=-1$
+- [ ] $x=2$
+
+**D.** ¿Puede tener más de una raíz? Elegí una respuesta.
+
+<details><summary>Sí</summary>✅ Correcto. Ya encontraste dos: $P(1)=0$ y $P(-1)=0$. Un polinomio de grado $3$ puede tener hasta tres raíces reales; en este caso la tercera es $\frac{3}{2}$.</details>
+
+<details><summary>No</summary>❌ Revisá los puntos B y C: tanto $1$ como $-1$ anulan el polinomio, así que tiene más de una raíz.</details>
 
 ## Operamos con polinomios
 
