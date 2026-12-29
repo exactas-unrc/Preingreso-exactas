@@ -69,11 +69,13 @@ $$P(10)=2\cdot 10^2+1=201$$
 
 #### Polinomios: nociones básicas
 
-**¿Qué es un polinomio?** Es una expresión algebraica de la forma
-
-$$P(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$$
-
-donde $a_n, \ldots, a_0$ son números reales, $a_n \neq 0$ y $n \in \mathbb{N}_0$.
+> [!WARNING|label:Pregunta]
+> ¿Qué es un polinomio?
+> Es una expresión algebraica de la forma
+>
+>$$P(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$$
+>
+>donde $a_n, \ldots, a_0$ son números reales, $a_n \neq 0$ y $n \in \mathbb{N}_0$.
 
 **Elementos de un polinomio.** En $P(x)=-3x^4+2x^2-7x+5$:
 
