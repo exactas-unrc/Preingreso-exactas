@@ -1,4 +1,4 @@
-* [Home](/)
+* [Inicio](/)
 * [Introducción](introduction.md)
 * [¿Qué vamos a aprender?](seccion1.md)
 * [Manos a la obra](seccion2.md)
