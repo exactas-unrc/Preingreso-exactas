@@ -1,14 +1,16 @@
-# Recordamos y aprendemos
+# Conocemos los polinomios
+
+## Recordamos y aprendemos
 
 Explicaciones teóricas breves, definiciones, propiedades, fórmulas.
 Incorporación de los videos explicativos.
 
-# Sistematización de lo estudiado
+## Sistematización de lo estudiado
 
 Esquemas o síntesis de lo teórico.
 Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
 
-# Ahora te toca a vos
+## Ahora te toca a vos
 **¿Cuál es el desarrollo de $(x+3)^2$?**
 
 <details>
@@ -118,5 +120,51 @@ Nivel 1: resolvé $2x+3=11$
 - [x] $x=2$
 - [x] $x=-2$
 - [ ] $x=4$
+
+# Operamos con polinomios
+
+## Recordamos y aprendemos
+
+Explicaciones teóricas breves, definiciones, propiedades, fórmulas.
+Incorporación de los videos explicativos.
+
+## Sistematización de lo estudiado
+
+Esquemas o síntesis de lo teórico.
+Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
+
+## Ahora te toca a vos  
+Ejercicios
+
+# Factorizamos polinomios
+
+## Recordamos y aprendemos
+
+Explicaciones teóricas breves, definiciones, propiedades, fórmulas.
+Incorporación de los videos explicativos.
+
+## Sistematización de lo estudiado
+
+Esquemas o síntesis de lo teórico.
+Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
+
+## Ahora te toca a vos  
+Ejercicios
+
+# Trabajamos con expresiones racionales
+
+## Recordamos y aprendemos
+
+Explicaciones teóricas breves, definiciones, propiedades, fórmulas.
+Incorporación de los videos explicativos.
+
+## Sistematización de lo estudiado
+
+Esquemas o síntesis de lo teórico.
+Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
+
+## Ahora te toca a vos  
+Ejercicios
+
 
 
