@@ -70,8 +70,40 @@ $$P(10)=2\cdot 10^2+1=201$$
 
 ### Sistematización de lo estudiado
 
-Esquemas o síntesis de lo teórico.
-Ejemplos resueltos paso a paso, con explicaciones de los procedimientos.
+#### Polinomios: nociones básicas
+
+**¿Qué es un polinomio?** Es una expresión algebraica de la forma
+
+$$P(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$$
+
+donde $a_n, \ldots, a_0$ son números reales, $a_n \neq 0$ y $n \in \mathbb{N}_0$.
+
+**Elementos de un polinomio.** En $P(x)=-3x^4+2x^2-7x+5$:
+
+| Elemento | Valor |
+| --- | --- |
+| Coeficiente principal | $a_n=-3$ |
+| Grado | $n=4$ |
+| Término independiente | $a_0=5$ |
+| Cantidad de términos | $4$ |
+
+**Grado.** Es el mayor exponente de la variable con coeficiente no nulo. Por ejemplo, $P(x)=5x^3-x+4$ tiene grado $3$.
+
+**Clasificación según la cantidad de términos**
+
+| Nombre | Cantidad de términos | Ejemplo |
+| --- | --- | --- |
+| Monomio | Uno | $2x^3$ |
+| Binomio | Dos | $x^2-5$ |
+| Trinomio | Tres | $x^2+3x-1$ |
+| Polinomio | Más de tres | $-3x^4+2x^2-7x+5$ |
+
+**Reducidos y completos**
+
+- **Reducido:** no tiene términos semejantes. Ejemplo: $2x^3+4x-1$
+- **Completo:** tiene términos de todos los grados, desde el mayor hasta el término independiente. Ejemplo: $x^3+2x^2+x+1$
+
+**Valor numérico.** Es el número que se obtiene al reemplazar la variable por un valor. Si $P(x)=2x^2-3x+1$, entonces $P(2)=2\cdot 2^2-3\cdot 2+1=3$.
 
 ### Ahora te toca a vos
 **¿Cuál es el desarrollo de $(x+3)^2$?**
