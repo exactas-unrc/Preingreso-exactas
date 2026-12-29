@@ -1,18 +1,33 @@
-// JUEGO CON PUNTAJE
-// En el .md, una lista con "- [ ]" es una pregunta y "[x]" marca las correctas.
+// EJERCICIOS INTERACTIVOS
+// En el .md:
+//   - [ ] opción      -> para marcar ([x] marca las correctas)
+//   - Grado: [[4]]    -> para escribir (entre [[ ]] va la respuesta)
+
+// Deja las respuestas en un formato comparable: "1,5" = "1.5" y "3/2" = "1.5"
+function leer(texto) {
+  var limpio = texto.replace(/\s/g, '').replace(/−/g, '-').replace(/,/g, '.');
+  var partes = limpio.split('/');
+  var numero = partes.length === 2 ? partes[0] / partes[1] : Number(limpio);
+  return limpio !== '' && !isNaN(numero) ? String(numero) : limpio.toLowerCase();
+}
 
 function armarJuego() {
-  var puntos = 0;
 
   // 1. Mirar cada lista de la página
   document.querySelectorAll('.markdown-section ul').forEach(function (lista) {
+
+    // 2. Cambiar cada [[respuesta]] por un casillero para escribir
+    if (lista.textContent.includes('[[')) {
+      lista.innerHTML = lista.innerHTML.replace(/\[\[(.*?)\]\]/g,
+        '<input type="text" size="6" data-respuesta="$1">');
+    }
+
     var casillas = Array.from(lista.querySelectorAll('input[type=checkbox]'));
+    var campos = Array.from(lista.querySelectorAll('input[data-respuesta]'));
 
-    // 2. Recordar cuáles son las correctas
+    // 3. Recordar cuáles son las casillas correctas y borrar las marcas
     var correctas = casillas.map(function (casilla) { return casilla.checked; });
-    if (!correctas.includes(true)) return; // no es una pregunta
-
-    // 3. Borrar las marcas para que el estudiante responda
+    if (!correctas.includes(true) && campos.length === 0) return; // no es una pregunta
     casillas.forEach(function (casilla) {
       casilla.checked = false;
       casilla.disabled = false;
@@ -25,20 +40,21 @@ function armarJuego() {
     lista.after(boton, mensaje);
 
     // 5. Corregir al tocar el botón
-    var intentos = 0;
     boton.onclick = function () {
-      intentos = intentos + 1;
       var acerto = casillas.every(function (casilla, i) {
         return casilla.checked === correctas[i];
+      });
+      campos.forEach(function (campo) {
+        var bien = leer(campo.value) === leer(campo.dataset.respuesta);
+        campo.style.border = '2px solid ' + (bien ? 'green' : '#a21d1a');
+        if (!bien) acerto = false;
       });
 
       if (!acerto) {
         mensaje.textContent = '❌ Todavía no. Probá otra vez.';
         return;
       }
-      if (intentos === 1) puntos = puntos + 1; // solo al primer intento
-      boton.disabled = true;
-      mensaje.textContent = '✅ ¡Correcto! Puntaje: ' + puntos;
+      mensaje.textContent = '✅ ¡Correcto!';
     };
   });
 }
